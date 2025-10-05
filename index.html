@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Delivery Order</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Food Delivery Order Form</h1>
+        <form id="deliveryForm">
+            <div class="form-group">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+            <div class="form-group">
+                <label for="address">Delivery Address:</label>
+                <textarea id="address" name="address" rows="3" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="cuisine">Select Cuisine:</label>
+                <select id="cuisine" name="cuisine" required>
+                    <option value="" disabled selected>-- Choose Cuisine --</option>
+                    <option value="Italian">Italian 🍝</option>
+                    <option value="Chinese">Chinese 🥡</option>
+                    <option value="Indian">Indian 🍛</option>
+                </select>
+            </div>
+
+            <div id="foodItemsSection" class="form-group">
+                <label>Select Food Items:</label>
+                <div id="foodItemsContainer">
+                    </div>
+            </div>
+
+            <div class="form-group">
+                <label for="deliveryDate">Preferred Delivery Date:</label>
+                <input type="date" id="deliveryDate" name="deliveryDate" required>
+            </div>
+
+            <div class="form-group">
+                <label>Payment Option:</label>
+                <div class="radio-group">
+                    <label>
+                        <input type="radio" name="paymentOption" value="Cash on Delivery" required>
+                        Cash on Delivery
+                    </label>
+                    <label>
+                        <input type="radio" name="paymentOption" value="Mobile Transaction">
+                        Mobile Transaction
+                    </label>
+                </div>
+            </div>
+
+            <button type="submit">Place Order</button>
+        </form>
+    </div>
+
+    <div id="confirmationModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Order Submitted! 🎉</h2>
+            <p>Thank you for your order! We will contact you shortly.</p>
+            <div id="confirmationDetails">
+                </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
